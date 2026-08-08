@@ -54,7 +54,7 @@ All generation is 100% client-side; no data is ever sent to a server.
 
 ## Shared Identity
 
-- Footer "Daryl John Tadeo" links to `https://daryltadeo.netlify.app/`
+- Footer "Daryl John Tadeo" links to `https://daryljohntadeo.space/`
 - Buy Me a Coffee copy: `"Found this useful? Support the work —"`
 - GA4 ID: `G-P1898N6HT7`
 

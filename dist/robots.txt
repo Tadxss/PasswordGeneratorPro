@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://dt-passwordgeneratorpro.netlify.app/sitemap.xml
